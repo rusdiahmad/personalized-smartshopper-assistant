@@ -1,0 +1,3 @@
+# Minimal requirements for the template project.
+# Add haystack, sentence-transformers, openai, etc. as needed when you replace templates with real pipelines.
+pymongo

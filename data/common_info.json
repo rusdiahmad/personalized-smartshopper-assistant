@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Bagaimana cara membeli produk?",
+    "answer": "Pilih produk, klik 'Add to Cart', lalu ke 'Checkout' dan ikuti instruksi pembayaran."
+  },
+  {
+    "question": "Berapa lama pengiriman?",
+    "answer": "Pengiriman biasanya memakan waktu 2-3 hari kerja tergantung lokasi dan opsi pengiriman."
+  },
+  {
+    "question": "Bagaimana cara meminta refund?",
+    "answer": "Ajukan permintaan refund melalui menu 'Pesanan Saya' dalam 3 hari setelah barang diterima, sertakan bukti masalah."
+  },
+  {
+    "question": "Apakah ada biaya pengembalian barang?",
+    "answer": "Biaya pengembalian bergantung pada kebijakan penjual; beberapa kasus ditanggung penjual."
+  },
+  {
+    "question": "Bagaimana cara melacak pesanan?",
+    "answer": "Masuk ke 'Riwayat Pesanan' dan klik 'Lacak' untuk melihat status pengiriman."
+  }
+]
